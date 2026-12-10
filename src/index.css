@@ -1,0 +1,65 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+
+  /* AUTOMATE Brand Colors */
+  --color-primary: #468FAF;
+  --color-primary-dark: #357B9B;
+  --color-primary-light: #A9D8E8;
+
+  /* Neutral Colors */
+  --color-navy: #243B53;
+  --color-navy-light: #344F68;
+  --color-background: #EAF5FA;
+  --color-surface: #FFFFFF;
+  --color-muted: #8293A3;
+  --color-border: #DFEAF0;
+
+  /* Supporting Colors */
+  --color-soft-blue: #F3F9FC;
+  --color-blue-tint: #E3F1F7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: #EAF5FA;
+  color: #243B53;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: #A9D8E8;
+  color: #243B53;
+}
+
+#root {
+  min-height: 100vh;
+}
